@@ -3,8 +3,6 @@ import AshfaqueFullPose from '/public/images/ashfaque-full-pose.jpg';
 import Tag from '@/components/data-display/tag';
 import Container from '@/components/layout/container';
 import Typography from '@/components/general/typography';
-import Link from '@/components/navigation/link';
-import { EXTERNAL_LINKS } from '@/lib/data';
 
 const AboutMeSection = () => {
   return (
@@ -28,55 +26,60 @@ const AboutMeSection = () => {
         </div>
 
         {/* Content */}
+
         <div className="flex max-w-xl flex-col gap-6">
-          <Typography variant="h3">
-            Curious about me? Here you have it:
-          </Typography>
+          <Typography variant="h3">A little more about me</Typography>
+
           <Typography>
-            I&apos;m a passionate frontend developer specializing in React and
-            Next.js, with occasional backend development using Node.js and
-            Express.js. I thrive on bringing the technical and visual aspects of
-            digital products to life. User experience, pixel-perfect design, and
-            writing clear, readable, and highly performant code are my top
-            priorities.
+            I&apos;m a frontend developer who enjoys turning ideas and
+            requirements into functional, intuitive digital experiences. Over
+            the years, I&apos;ve worked on a variety of web applications, from
+            e-commerce platforms and booking systems to business management
+            tools.
           </Typography>
+
           <Typography>
-            I began my journey as a web developer in 2021. Now in my late
-            twenties and three years into my career as a frontend developer,
-            I&apos;m building cutting-edge web applications using Next.js,
-            React, TypeScript, TailwindCSS, and much more.
+            My primary focus is frontend development with React.js and Next.js,
+            along with JavaScript and TypeScript. I&apos;ve also gained hands-on
+            experience with Shopify Hydrogen and headless commerce, working on
+            storefront features, custom checkout extensions and integrations. I
+            enjoy understanding how things work beyond the UI, which has also
+            given me experience with Node.js, Express.js and API integrations.
           </Typography>
+
           <Typography>
-            I am very much a progressive thinker and enjoy working on products
-            end to end, from ideation all the way to development.
+            I value clean code, reusable components and thoughtful architecture.
+            I enjoy taking ownership of features, collaborating with teams and
+            working through challenging problems to deliver reliable solutions.
           </Typography>
+
           <Typography>
-            When I&apos;m not in full-on developer mode, you can find me
-            traveling or hovering over YouTube and Instagram. You can follow me
-            on{' '}
-            <Link
-              noCustomization
-              externalLink
-              withUnderline
-              href={EXTERNAL_LINKS.GITHUB}
-            >
-              GitHub
-            </Link>{' '}
-            where I share tech-related bites and build in public.
+            Outside of development, I enjoy travelling, exploring new places and
+            spending time on YouTube. I also enjoy sharing what I learn and
+            keeping up with the ever-evolving world of web development.
           </Typography>
-          <Typography>Finally, some quick bits about me.</Typography>
+
+          <Typography>Some quick things about me:</Typography>
+
           <div className="flex flex-col gap-2 md:flex-row md:gap-6">
             <ul className="flex list-inside list-disc flex-col gap-2">
-              <Typography component="li">Mechanical Engineer</Typography>
-            </ul>
-            <ul className="flex list-inside list-disc flex-col gap-2">
+              <Typography component="li">
+                Mechanical Engineering background
+              </Typography>
               <Typography component="li">Avid learner</Typography>
             </ul>
+            <ul className="flex list-inside list-disc flex-col gap-2">
+              <Typography component="li">
+                Interested in new technologies
+              </Typography>
+              <Typography component="li">Enjoy travelling</Typography>
+            </ul>
           </div>
+
           <Typography>
-            I&apos;m available for freelance work or full-time job
-            opportunities, so feel free to reach out and say hello! I promise I
-            don&apos;t bite 😉
+            I&apos;m always open to connecting with fellow developers,
+            discussing interesting ideas and exploring new full-time frontend
+            development opportunities. Feel free to reach out!
           </Typography>
         </div>
       </div>

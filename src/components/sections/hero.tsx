@@ -30,21 +30,24 @@ const HeroSection = () => {
               Hi, I&apos;m Ashfaque{' '}
               <span className="inline-block animate-waving-hand">👋</span>
             </Typography>
+
             <Typography>
-              Hi there, I&apos;m Ashfaque, a frontend developer specializing in
-              React and Next.js. With two years of experience, I focus on
-              creating exceptional web applications that prioritize user
-              experience, performance, and modern design. I&apos;m passionate
-              about staying updated with the latest trends and sharing insights
-              with the developer community. Even though I have been developing
-              web applications for two years, I still love it as if it was
-              something new.
+              I&apos;m a Frontend Developer with 4+ years of experience building
+              modern, scalable and user-focused web applications. I specialize
+              in React.js, Next.js, JavaScript and TypeScript, with hands-on
+              experience developing headless e-commerce solutions using Shopify
+              Hydrogen. My work involves building reusable UI architectures,
+              implementing complex business workflows, integrating APIs and
+              delivering production-ready features. I enjoy solving challenging
+              frontend problems, writing clean and maintainable code, and
+              continuously improving my skills to build better digital
+              experiences.
             </Typography>
           </div>
           <div className="flex flex-col gap-2">
             <div className="flex gap-2">
               <MapPin className="stroke-gray-600" />
-              <Typography>Kumta, India</Typography>
+              <Typography>Bangalore, India</Typography>
             </div>
 
             <div className="flex items-center gap-2">
@@ -54,9 +57,7 @@ const HeroSection = () => {
                   <span className="relative inline-flex h-3 w-3 rounded-full bg-emerald-500"></span>
                 </span>
               </div>
-              <Typography>
-                Available for new projects & Job opportunities
-              </Typography>
+              <Typography>Open to Frontend Developer Opportunities</Typography>
             </div>
           </div>
           <SocialIcons />

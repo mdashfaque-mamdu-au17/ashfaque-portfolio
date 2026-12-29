@@ -17,6 +17,7 @@ import LogoGit from '/public/images/logos/icon-git.svg';
 import PixelotechLogo from '/public/images/logos/pixelotech-logo.jpeg';
 import WooshelfLogo from '/public/images/logos/wooshelf-logo.jpeg';
 import F22LabsLogo from '/public/images/logos/f22_labs_logo.jpeg';
+import RetailInsightsLogo from '/public/images/logos/retail-insights-logo.jpeg';
 
 import AvatarDummy from '/public/images/avatar-dummy.svg';
 
@@ -149,16 +150,32 @@ export const TECHNOLOGIES: TechDetailsTypes[] = [
 
 export const EXPERIENCES: ExperienceDetails[] = [
   {
+    logo: RetailInsightsLogo,
+    logoAlt: 'The Retail Insights Logo',
+    position: 'Software Engineer',
+    startDate: new Date(2026, 2),
+    currentlyWorkHere: true,
+    summary: [
+      'Own frontend development of a headless jewellery e-commerce storefront using Shopify Hydrogen, Remix and JavaScript.',
+      'Developed reusable campaign and collection pages using Shopify Metaobjects and GraphQL Storefront API.',
+      'Implemented wishlist functionality, configurable store locator and complex e-commerce workflows including Moment Plan Redemption and Friends & Family sale restrictions.',
+      'Built custom Shopify Checkout UI Extensions for promotional offers and developed interactive digital catalogues with product pricing and availability.',
+      'Developed reusable storefront components, WhatsApp integrations and Made to Order workflows, while supporting UAT, production releases and CI/CD pipeline updates.',
+    ],
+  },
+  {
     logo: PixelotechLogo,
     logoAlt: 'Pixelotech Logo',
     position: 'Frontend Developer',
     startDate: new Date(2023, 7),
-    currentlyWorkHere: true,
+    endDate: new Date(2026, 0),
+    currentlyWorkHere: false,
     summary: [
-      'Led project development, overseeing frontend architecture & implementation.',
-      'Spearheaded cross-team collaboration transforming project requirements into deliverables.',
-      'Mentored junior developers, Conducted code quality maintenance via regular reviews.',
-      'Worked directly with stakeholders, ensuring frequent updates & continuous improvement.',
+      'Kookxtra Marketplace: Independently developed a multi-store e-commerce and service marketplace using Next.js, React.js, TypeScript, Tailwind CSS and shadcn/ui.',
+      'Implemented location-based store discovery, configurable storefronts, product browsing, booking and scheduling, cart management, order tracking, coupons and Stripe payment integration.',
+      'Zentrova: Developed React-based Chrome extension modules integrating OneTrust and Whistic platforms, including questionnaire imports, AI-generated responses and automated answer submission.',
+      'RAC – Godrej Dealer Management: Independently developed an internal dealer management application covering customer management, showroom walk-ins, product management and delivery workflows.',
+      'ARCZ – Interactive Lighting Configurator: Engineered custom SVG-based lighting layouts using React.js, Next.js and TypeScript, implementing dimension calculations, unit conversions and backend-integrated PDF generation.',
     ],
   },
   {
@@ -167,24 +184,26 @@ export const EXPERIENCES: ExperienceDetails[] = [
     position: 'Frontend Developer',
     startDate: new Date(2023, 2),
     endDate: new Date(2023, 5),
+    currentlyWorkHere: false,
     summary: [
-      'Acted as team lead in different projects.',
-      'Brainstormed new ideas & gathered requirements for internal projects.',
-      'Designed architecture of different projects (frontend + backend).',
-      'Worked on enterprise-level projects for a variety of clients.',
-      'Handled sprint planning & task distribution.',
+      'Contributed to flight and hotel booking interfaces for the T4 Travels platform, implementing seat selection and availability validation workflows.',
+      'Developed interactive seat selection functionality with pricing updates and state-based availability logic.',
+      'Integrated third-party booking APIs and developed reusable UI components for multi-step flight and hotel booking workflows.',
+      'Collaborated with senior developers and backend engineers to validate booking workflows and improve the checkout experience.',
     ],
   },
   {
     logo: F22LabsLogo,
-    logoAlt: 'F22 Labs logo',
-    position: 'Junior Frontend Developer ',
+    logoAlt: 'F22 Labs Logo',
+    position: 'Frontend Developer',
     startDate: new Date(2022, 2),
     endDate: new Date(2022, 8),
+    currentlyWorkHere: false,
     summary: [
-      'Successfully converted Figma designs into web applications as part of a collaborative team eﬀort.',
-      ' Collaborated closely with the backend team to integrate APIs with the frontend, ensuring seamless data ﬂow and functionality.',
-      'Worked in conjunction with the QA team to identify and address bugs, enhancing the overall quality and performance of applications.',
+      'Contributed to frontend development and maintenance of the Network FP public directory platform, implementing UI features for professional listings and profile visibility.',
+      'Improved responsive layouts across desktop, tablet and mobile devices using CSS and media queries.',
+      'Developed and refined reusable UI components and integrated REST APIs to retrieve and display dynamic directory data.',
+      'Collaborated with senior developers and cross-functional teams during sprint cycles to deliver UI enhancements and resolve frontend issues.',
     ],
   },
 ];
